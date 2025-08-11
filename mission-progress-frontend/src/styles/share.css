@@ -1,0 +1,60 @@
+.share-btn {
+  background: #6c63ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background 0.2s;
+}
+.share-btn:hover {
+  background: #48c6ef;
+}
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+.modal {
+  background: #23272f;
+  padding: 2rem;
+  border-radius: 12px;
+  color: #f5f6fa;
+  min-width: 300px;
+  box-shadow: 0 2px 16px rgba(31, 38, 135, 0.18);
+}
+.modal input {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #444857;
+  background: #2c313c;
+  color: #f5f6fa;
+}
+.modal button {
+  margin-right: 0.5rem;
+  background: #6c63ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.modal button[type="button"] {
+  background: #444857;
+}
+.modal button:hover {
+  background: #48c6ef;
+}

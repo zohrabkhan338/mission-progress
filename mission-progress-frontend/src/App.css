@@ -1,0 +1,11 @@
+#root {
+  max-width: 1280px;
+  height: 100vh;
+  display: flex;
+  flex: 1;
+}
+.app-container {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}

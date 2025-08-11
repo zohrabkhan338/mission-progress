@@ -1,0 +1,26 @@
+.send-message-form {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1.5rem 0;
+}
+.send-message-form input {
+  flex: 1;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #444857;
+  background: #2c313c;
+  color: #f5f6fa;
+}
+.send-message-form button {
+  background: #6c63ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.send-message-form button:hover {
+  background: #48c6ef;
+}
